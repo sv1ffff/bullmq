@@ -87,8 +87,8 @@
     "tsc:all": "tsc && tsc -p tsconfig-cjs.json"
   },
   "dependencies": {
-    "cron-parser": "5.11.0",
-    "msgpackr": "2.1.4",
+    "cron-parser": "5.12.0",
+    "msgpackr": "2.1.6",
     "node-abort-controller": "3.1.1",
     "semver": "7.8.6",
     "tslib": "2.9.1"
@@ -250,12 +250,12 @@
   "resolutions": {
     "fast-uri": "4.2.4",
     "js-yaml": "5.6.1",
-    "minimatch": "11.0.25",
+    "minimatch": "11.0.28",
     "tar": "8.2.2",
     "yaml": "2.9.1",
-    "**/@npmcli/map-workspaces/glob": "15.0.10",
-    "**/@npmcli/package-json/glob": "15.0.10",
-    "**/cacache/glob": "15.0.10",
-    "**/npm/glob": "15.0.10"
+    "**/@npmcli/map-workspaces/glob": "15.0.16",
+    "**/@npmcli/package-json/glob": "15.0.16",
+    "**/cacache/glob": "15.0.16",
+    "**/npm/glob": "15.0.16"
   }
 }
